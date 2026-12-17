@@ -1,8 +1,10 @@
 # Batch Energy Consumption Prediction
 
-This project predicts energy consumption (kWh) per production batch using batch setup information, utility meter readings and equipment runtime logs. Four regression models are compared to see how accurately batch energy use can be estimated.
+Energy consumption can vary considerably between production batches depending on operating conditions, utility usage and equipment runtime. This project explores whether these factors can be used to estimate the total energy consumed by individual batches in a chemical manufacturing plant.
 
-The data is synthetic and represents a chemical manufacturing plant.
+Batch setup information, utility meter readings and equipment runtime logs are cleaned, aggregated and combined into a single batch-level dataset. Four regression models are trained and compared to identify the most suitable approach for estimating energy consumption.
+
+The project uses synthetic chemical plant data and explores how machine learning can support energy monitoring, utility cost estimation and process efficiency analysis.
 
 ## Data
 
